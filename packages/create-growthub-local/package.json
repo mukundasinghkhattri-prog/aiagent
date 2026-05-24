@@ -1,0 +1,45 @@
+{
+  "name": "@growthub/create-growthub-local",
+  "version": "0.13.5",
+  "description": "Guided installer for Growthub Local and Agent Workspace as Code: create a governed workspace with matching CLI, fork metadata, and local-first lifecycle.",
+  "license": "MIT",
+  "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Growthub-ai/growthub-local",
+    "directory": "packages/create-growthub-local"
+  },
+  "homepage": "https://github.com/Growthub-ai/growthub-local#readme",
+  "bugs": {
+    "url": "https://github.com/Growthub-ai/growthub-local/issues"
+  },
+  "bin": {
+    "create-growthub-local": "./bin/create-growthub-local.mjs"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@growthub/cli": "0.13.5"
+  },
+  "keywords": [
+    "growthub",
+    "paperclip",
+    "local",
+    "gtm",
+    "dx",
+    "ai-agents",
+    "agent-orchestration",
+    "local-dev"
+  ],
+  "files": [
+    "bin",
+    "README.md"
+  ],
+  "scripts": {
+    "pack:dry-run": "npm pack --dry-run"
+  }
+}
